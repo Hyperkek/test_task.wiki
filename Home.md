@@ -12,3 +12,6 @@
 
 - Пример содержания таблицы Pallets в базе данных:
 > > ![image](https://github.com/user-attachments/assets/dcb2177c-d497-46d8-ac95-5f21daa1690f)
+
+- Пример запуска тестов:
+> ![image](https://github.com/user-attachments/assets/95cbb8d0-f0ea-4994-b332-561f2938a1f9)
